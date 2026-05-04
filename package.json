@@ -1,0 +1,10 @@
+{
+  "name": "mindbuddy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "mobile": "cd mobile && npm start",
+    "install:all": "cd backend && npm install && cd ../mobile && npm install"
+  }
+}
